@@ -49,4 +49,4 @@ notes/rpp/rpp-archive/rpp-meetings/
 tmp/
 
 # Ignore Smart Environment folder
-.smart-env.claude/
+.claude/settings.local.json
