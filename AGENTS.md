@@ -44,8 +44,6 @@ When creating or editing content, convert any non-compliant links to the correct
 - `link-check.yml`: internal markdown link targets
 - `tag-check.yml`: new single-use tags and quoted duplicates
 
-`fetch-discord-urls.yml` runs only by hand and commits fetched pages to `tools/workflows/library/data/fetched-batches/`.
-
 ## Obsidian MCP Tools
 
 If you use the Obsidian MCP server, always name the file: use `get_vault_file`, `create_vault_file`, `patch_vault_file`, `append_to_vault_file`, `delete_vault_file`, `search_vault_simple` and `list_vault_files`. Don't use the active-file methods (`get_active_file`, `update_active_file`, `append_to_active_file`, `patch_active_file`, `delete_active_file`); they depend on whatever the Obsidian window has open.
