@@ -36,14 +36,6 @@ When creating or editing content, convert any non-compliant links to the correct
 - **story** (extends file): parent of article, study, guide
 - Direct children of file: concept, link, person, group, project, place, gathering, question, index
 
-## Checks on pull requests
-
-`.github/workflows/` runs these on pull requests that change markdown:
-
-- `frontmatter-lint.yml`: required frontmatter fields in `data/` and `docs/`
-- `link-check.yml`: internal markdown link targets
-- `tag-check.yml`: new single-use tags and quoted duplicates
-
 ## Obsidian MCP Tools
 
 If you use the Obsidian MCP server, always name the file: use `get_vault_file`, `create_vault_file`, `patch_vault_file`, `append_to_vault_file`, `delete_vault_file`, `search_vault_simple` and `list_vault_files`. Don't use the active-file methods (`get_active_file`, `update_active_file`, `append_to_active_file`, `patch_active_file`, `delete_active_file`); they depend on whatever the Obsidian window has open.
