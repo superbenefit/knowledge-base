@@ -567,6 +567,8 @@ The patterns and primitives outlined in the DAO primitives framework provide a f
 
 Remember that operational governance is fundamentally about unleashing human potential through better [coordination](data/concepts/coordination.md). Start with clear purpose alignment and basic coordination mechanisms, then evolve your operational structure based on real experience and feedback from the teams doing the work. The most effective operational governance emerges when autonomous teams have both the freedom to innovate and the support to coordinate effectively.
 
+May your operational governance implementation create the conditions for your network to execute brilliantly, adapt continuously, and achieve meaningful impact in the world.
+
 ---
 
 ## Related Concepts

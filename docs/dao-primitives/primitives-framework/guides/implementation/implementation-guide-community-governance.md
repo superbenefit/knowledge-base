@@ -626,6 +626,15 @@ May your governance implementation create the conditions for your community to t
 
 ## Related Concepts
 
+- [Community Governance](data/resources/patterns/community-governance.md) - Pattern for constituency-scale governance
+- [Operational Governance](data/resources/patterns/operational-governance.md) - Execution within community-set boundaries
+- [Multi-Stakeholder Governance](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-multi-stakeholder-governance.md) - Managing stakeholder relationships
+- [Governance](data/concepts/governance.md) - Decision-making frameworks
+- [DAOs](data/concepts/daos.md) - Organizations using community governance
+- [Coordination](data/concepts/coordination.md) - Mechanisms for collective action
+- [Primitives](data/concepts/primitives.md) - Building blocks for governance systems
+- [Teams](data/concepts/teams.md) - Groups participating in community governance
+
 - [Governance](data/concepts/governance.md) - Decision-making systems being implemented
 - [DAOs](data/concepts/daos.md) - Organizations implementing these patterns
 - [Coordination](data/concepts/coordination.md) - Mechanisms for implementing governance
