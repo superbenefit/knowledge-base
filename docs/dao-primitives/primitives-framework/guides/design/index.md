@@ -1,4 +1,12 @@
-
+---
+group: dao-primitives
+title: DAO Primitives Design Guide
+description: Using the Primitives Framework in your design process
+type: guide
+tags:
+  - dao-primitives
+publish: true
+---
 
 **Design [Governance](data/concepts/governance.md) & Operational Structures**
 

@@ -2,6 +2,10 @@
 group: dao-primitives
 title: DAO Primitives Discovery Guide
 description: Using the Primitives Framework in your discovery process
+type: guide
+tags:
+  - dao-primitives
+publish: true
 ---
 
 Map your organizational context through group sense-making. Identify the distinct social groups (trust zones) where collaboration occurs, assess their developmental stage and scale, and surface shared or divergent perspectives on purpose and practice. Use these structured approaches to enhance existing discovery processes or build one from scratch.

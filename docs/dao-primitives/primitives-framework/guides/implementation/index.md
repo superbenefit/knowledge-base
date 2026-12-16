@@ -1,3 +1,13 @@
+---
+group: dao-primitives
+title: DAO Primitives Implementation Guide
+description: Using the Primitives Framework in your implementation process
+type: guide
+tags:
+  - dao-primitives
+publish: true
+---
+
 ### 1. Design Implementation Steps
 
 Create a clear roadmap for implementing the [governance](data/concepts/governance.md) system. Account for dynamic group development—complex governance systems evolve rather than launching fully formed.
