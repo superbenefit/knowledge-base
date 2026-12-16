@@ -20,6 +20,24 @@ Design and implement [coordination-scale](docs/dao-primitives/primitives-framewo
 
 Use the [DAO Primitives framework](docs/dao-primitives/primitives-framework/guides/concepts.md) to compose operational structures from fundamental building blocks, creating systems tailored to your network's needs.
 
+[Crypto primitives](data/concepts/primitives.md) give us the opportunity to fundamentally redesign organizational and financial models in ways that are better for individuals, communities and society. This opportunity to reimagine organizations brings with it complexity, as structures and practices that were once fixed become flexible and adaptable. As a result, we need to lean on primitives, and patterns for combining these primitives, that we can use to reliably produce organizational structures with the features we want.
+
+At SuperBenefit we have developed the [DAO primitives framework](docs/dao-primitives/primitives-framework/guides/concepts.md) to provide a set of primitives and patterns with which these new organizational structures can be composed.
+
+We have identified and experimented with using the DAO primitives framework to produce governance systems based on 3 interlocking governance structures: [Community Governance](data/concepts/governance.md), [Operational Governance](data/concepts/governance.md) and [Multi-Stakeholder Governance](docs/dao-primitives/implementation/patterns/constituency-scale-patterns/multi-stakeholder-governance.md).
+
+Guides to setting up these 3 interlocking governance structures can be found here:
+
+- [Implementation-guide-operational-governance](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-operational-governance.md) (this guide)
+- [Implementation-guide-multi-stakeholder-governance](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-multi-stakeholder-governance.md)
+- [Implementation-guide-community-governance](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-community-governance.md)
+
+This guide focuses on setting up an Operational Governance structure. This approach can be used both as part of the above layered governance system, outlined above, or alternatively, this guide can be used to create an operational structure to interface with different approaches to community and multi-stakeholder governance.
+
+Creating an operational governance structure is not a simple task. We recommend getting support from an experienced facilitator to help you through this process.
+
+_Note: this implementation guide follows the structure outlined in the DAO Primitives [group-facilitation](docs/dao-primitives/primitives-framework/guides/index.md) process. It outlines specific steps for the Design and Implementation steps in this process. It assumes that at least an early version of community governance has been implemented and therefore core network purpose and high-level goals have been established and that the network is ready to commence with designing its operational governance structure._
+
 ### Related Implementation Guides
 
 Operational Governance works as part of an interlocking three-layer system, or independently with alternative community governance models:

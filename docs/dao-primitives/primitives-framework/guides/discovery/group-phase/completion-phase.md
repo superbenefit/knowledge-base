@@ -45,6 +45,10 @@ The Completion Phase marks the intentional closure of a group that has fulfilled
 
 Complete this phase by documenting learnings, transitioning assets, and formally closing the group's operations.
 
+The Completion Phase marks the final [group phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/index.md) of development, where a group that has fulfilled its purpose or reached a natural end point engages in a deliberate process of closure and transition. Following the active delivery work of the [iteration phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/iteration-phase.md), this phase focuses on preserving the group's legacy, ensuring its knowledge and resources transition appropriately, and celebrating its achievements. Just as beginning a group requires intentionality, so too does ending one—a thoughtful completion process honors the group's contributions while freeing resources for new opportunities within the network.
+
+Every group consumes resources - whether that's team members' time, financial assets, or communication bandwidth. When a group's purpose is fulfilled, a clear process for winding down operations ensures these resources can be redirected where needed. Without such processes, organizations accumulate organizational debt, becoming rigid and inefficient. This directly undermines the flexible decision-making and resource allocation that these decentralized structures aim to achieve.
+
 ## Key Characteristics
 
 - **Decision to Close:** This could be made by the team itself or by a coordinating entity in the structure that has responsibility for the team.
