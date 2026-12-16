@@ -49,4 +49,4 @@ The article argues that DAOs, when properly designed, can uniquely combine both 
 - **Cells**: Autonomous teams that form the building blocks of multi-scale networks
 - **[Agreements](data/concepts/agreements.md)**: The shared understandings that connect activities across sca[concepts](docs/dao-primitives/primitives-framework/guides/concepts.md) fundamental scaling dynamics in organizational systems
 - Building DAOs as scalable networks: Proposes multi-scale governance approaches for decentralized organizations
-- [primitives-framework-concepts](docs/dao-primitives/primitives-framework/concepts/index.md): Provides detailed analysis of different group scales and their characteristics
+- [primitives-framework-concepts](docs/dao-primitives/primitives-framework/guides/concepts.md): Provides detailed analysis of different group scales and their characteristics

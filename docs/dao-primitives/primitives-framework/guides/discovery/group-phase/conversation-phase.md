@@ -43,6 +43,12 @@ The Conversation Phase focuses on open exploration, idea generation, and relatio
 
 Move to [Formation Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/formation-phase.md) when discovery is complete.
 
+The Conversation Phase represents the foundational [group phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/index.md) of development within decentralized [networks](data/concepts/networks.md), characterized by open exploration, idea generation, and relationship building. During this phase, potential collaborators gather around areas of shared interest to explore possibilities before formal structures or commitments are established. The primary goal is to establish shared context, build relationships, and develop a collective vision that can inspire and guide future collaboration.
+
+At a high level, the activities of a Conversation phase group can be described as "Discovery." This can often manifest as a formal discovery process resulting in a discovery report as an indicator that the group has completed the Conversation phase of its development.
+
+When the Conversation phase is complete, a group is ready to move on to the [Formation Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/formation-phase.md).
+
 ## Key Characteristics
 
 - **Shared Vision Formation:** Conversations gradually crystallize around a common understanding of [purpose](data/concepts/purpose.md), creating the foundation for purpose alignment that will guide the group's evolution through subsequent phases.

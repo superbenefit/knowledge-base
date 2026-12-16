@@ -12,6 +12,14 @@ publish: true
 
 Constituency Scale represents hundreds to millions of stakeholders who share common interests, emphasizing participation, representation, and collective [decision-making](data/concepts/decisions.md) across a wider [community](data/concepts/community.md) than [Collaboration](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md) or [Coordination](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md) scales.
 
+Constituency Scale represents a broad-based level of group organization, encompassing a large and diverse group of stakeholders who share a common interest or benefit from the organization's activities.
+
+Unlike the [collaboration-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md) and [coordination-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md) scales, which focus on smaller, more tightly coupled [groups](data/concepts/groups.md) and sets of groups, Constituency Scale emphasizes participation, representation, and collective [decision-making](data/concepts/decisions.md) across a wider [community](data/concepts/community.md). This can range into the millions for a democratic nation. But can also be relatively small numbers, for example a small DAO [network](data/concepts/networks.md).
+
+This scale is often necessary when [decisions](data/concepts/decisions.md) need to be made that affect a large and diverse population, requiring mechanisms for ensuring that the voices of all stakeholders are heard and considered.
+
+However, there is a necessary trade-off between scale and the complexity of decisions that it can handle. [Collaboration](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md) scale can handle complexity, nuance, tension, etc., [coordination-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md) scale is more constrained and only able to make more formal decisions (usually that have bubbled up as options from collaboration scale groups). Constituency scale is more constrained still. At large numbers, there is little scope for complex [decision-making](data/concepts/decisions.md) and usually simple voting mechanisms are used.
+
 ## When This Scale Applies
 
 This scale is appropriate for your organization when you observe:

@@ -54,7 +54,7 @@ In [Community Governance](data/resources/patterns/community-governance.md), "com
 
 As described in [Building DAOs as scalable networks](docs/dao-primitives/articles/Building DAOs as scalable networks.md), community governance "safeguards the purpose of the network" and includes a diverse set of stakeholders: "Cell contributors, founders, partners (sponsors, funders etc), as well as others that have a stake in the purpose of th[Conversation Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/conversation-phase.md)roup Development
 
-During the early [Conversation Phase](docs/dao-primitives/primitives-framework/concepts/group-phase/conversation-phase.md) of group development, community serves as the foundation for exploration and idea generation. This phase is characterized by "open exploration and idea generation" where "all perspectives are valued" to establish a shared vision and understanding.
+During the early [Conversation Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/conversation-phase.md) of group development, community serves as the foundation for exploration and idea generation. This phase is characterized by "open exploration and idea generation" where "all perspectives are valued" to establish a shared vision and understanding.
 
 The community at this stage focuses on relationship building, creating trust and rapport among members that will be essential for effective collaboration in later stages of development.
 ---
