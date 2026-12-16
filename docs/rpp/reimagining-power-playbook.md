@@ -342,9 +342,9 @@ The key is honest assessment of your starting point. Pushing beyond organization
 The ICS and AIFS experiments leveraged the DAO Primitives Framework to help design and implement governance experiments and final structures. The framework contains a set of lenses through which to understand how governance structures can be composed to serve specific organizational needs across a series of different phases and scales. These lenses, along with implementation guides and governance patterns, provide a framework for creating small experiments that can evolve into sophisticated decentralized governance structures that can operate at scale.
 
 - [DAO Primitives Framework](/docs/dao-primitives/primitives-framework/index.md)
-- [Community Governance Implementation Guide](/docs/dao-primitives/primitives-framework/implementation/implementation-guide-community-governance.md)
-- [Multi-stakeholder Governance Implementation Guide](/docs/dao-primitives/primitives-framework/implementation/implementation-guide-multi-stakeholder-governance.md)
-- [Operational Governance Implementation Guide](/docs/dao-primitives/primitives-framework/implementation/implementation-guide-operational-governance.md)
+- [Community Governance Implementation Guide](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-community-governance.md)
+- [Multi-stakeholder Governance Implementation Guide](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-multi-stakeholder-governance.md)
+- [Operational Governance Implementation Guide](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-operational-governance.md)
 
 ---
 
