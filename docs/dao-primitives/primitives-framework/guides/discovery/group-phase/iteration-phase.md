@@ -43,6 +43,12 @@ The Iteration Phase represents mature execution where [groups](data/concepts/gro
 
 Move to [Completion Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/completion-phase.md) when the group's [purpose](data/concepts/purpose.md) is fulfilled, or evolve the group's structure to address new challenges.
 
+The Iteration Phase represents the mature [index](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/index.md) where [groups](data/concepts/groups.md) transition from establishing their structures and processes in the [organization phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/organization-phase.md) to focused execution on their [purpose](data/concepts/purpose.md) and goals. In this phase, a group leverages its fully implemented operational capabilities and [governance](data/concepts/governance.md) systems to deliver maximum value and impact. The emphasis shifts from internal development to effective delivery, with [coordination](data/concepts/coordination.md) becoming a key mechanism for accessing necessary [resources](data/concepts/resources.md), capabilities, and support from the broader [network](data/concepts/networks.md) or ecosystem.
+
+The iteration phase is where a group, as an autonomous (or semi-autonomous) entity, both leverages and contributes to the power and collective intelligence of the decentralized [network](data/concepts/networks.md) it inhabits (or in the case of a DAO, is creating).
+
+When the Iteration phase is complete, a group may either evolve into a [governance](data/concepts/governance.md) or operational structure or enter a [completion phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/completion-phase.md) as its [purpose](data/concepts/purpose.md) is fulfilled.
+
 ## Key Characteristics
 
 - **Purpose-Driven Execution:** The group's activities are tightly aligned with its core [purpose](data/concepts/purpose.md), with clear prioritization of high-impact initiatives that advance its goals.

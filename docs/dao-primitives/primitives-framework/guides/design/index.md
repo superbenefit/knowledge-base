@@ -12,9 +12,13 @@ publish: true
 
 Translate discovery insights into concrete governance and operational structures. Move from broad stakeholder alignment to specific organizational architecture, balancing technical requirements with human dynamics.
 
+The design phase translates the insights and shared understanding from discovery into concrete governance and operational structures. This process moves from broad stakeholder alignment to specific organizational architecture, requiring careful attention to both the technical requirements of governance systems and the human dynamics that will animate them.
+
 > **Note**: Design uses organizational **patterns** (DAOs, Cells, Roles, Tasks) as structural building blocks. During implementation, you'll select technical **primitives** (smart contracts, governance protocols, tools) to realize these patterns.
 
 ## 1. Define Purpose and High-Level Goals
+
+_If they have not already been defined and agreed upon in the discovery step_
 
 ### Activity: Purpose Statement Development
 
@@ -30,6 +34,10 @@ Translate discovery insights into concrete governance and operational structures
 Define the overarching parameters of your [governance](data/concepts/governance.md) and operational system based on the discovery report. Identify requirements emerging from articulated [purpose](data/concepts/purpose.md), stakeholder needs, planned activities, and operational constraints.
 
 Map requirements to bridge discovery insights with specific design choices. Clear requirements prevent defaulting to familiar-but-unsuitable patterns or paralysis from overwhelming options.
+
+Based on the discovery report, the design team needs to define the overarching parameters of the [governance](data/concepts/governance.md) and operational system. These requirements emerge from the articulated [purpose](data/concepts/purpose.md) and high-level goals, as well as the needs and desires of different stakeholders, the activities they want to engage in, and the constraints they operate within.
+
+This requirements mapping process serves as a bridge between the broad insights from discovery and the specific design choices that follow. Without clear requirements, design teams often default to familiar patterns that may not serve the group's actual needs, or they become paralyzed by the overwhelming array of governance options available.
 
 ### Governance Requirements
 
@@ -56,7 +64,7 @@ For small teams with a clear mandate, this requirements mapping can often be com
 
 ### 1. Choose a Governance Approach
 
-Based on the articulated [purpose](data/concepts/purpose.md) and mapped requirements, the design team must narrow in on a particular [governance](data/concepts/governance.md) approach from the many available options for decentralized governance. The [tags/community-governance](data/resources/patterns/community-governance.md) pattern outlines several approaches worth considering, but the choice will depend on multiple factors including the specific needs of the group, the nature of their work, and the structure and culture of existing [networks](data/concepts/networks.md) they coordinate with.
+Based on the articulated [purpose](data/concepts/purpose.md) and mapped requirements, the design team must narrow in on a particular [governance](data/concepts/governance.md) approach from the many available options for decentralized governance. The [Community Governance](data/resources/patterns/community-governance.md) pattern outlines several approaches worth considering, but the choice will depend on multiple factors including the specific needs of the group, the nature of their work, and the structure and culture of existing [networks](data/concepts/networks.md) they coordinate with.
 
 The discovery phase should have surfaced key insights into what qualities the group wants from its governance approach—whether they prioritize maximally decentralized [decision-making](data/concepts/decisions.md), trust and capture resistance, technical sophistication, or other values. These insights become crucial selection criteria when evaluating governance options.
 
@@ -85,7 +93,7 @@ Using organizational patterns as building blocks:
 
 > **Note**: These are organizational patterns (structural building blocks), distinct from technical primitives (implementation tools like smart contracts, tokens, governance protocols) that you'll select during implementation.
 
-The design process involves determining which combination of these patterns will best serve the group's requirements, then identifying specific approaches for how to compose them into functional structures. Examples of using these patterns to compose governance and operational models can be found in [index](docs/dao-primitives/implementation/case-studies/index.md), including case studies like [artifacts/primitives-framework/studies/rpp-governance-case-study](docs/dao-primitives/primitives-framework/studies/rpp-governance-case-study.md).
+The design process involves determining which combination of these patterns will best serve the group's requirements, then identifying specific approaches for how to compose them into functional structures. Examples of using these patterns to compose governance and operational models can be found in [index](docs/dao-primitives/implementation/case-studies/index.md), including case studies like [docs/dao-primitives/primitives-framework/studies/rpp-governance-case-study](docs/dao-primitives/primitives-framework/studies/rpp-governance-case-study.md).
 
 ### 4. Feedback and Approval
 

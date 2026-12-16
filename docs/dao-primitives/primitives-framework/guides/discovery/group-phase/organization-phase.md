@@ -45,6 +45,12 @@ The Organization Phase transitions from design to implementation, establishing f
 
 Move to [Iteration Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/iteration-phase.md) when formal structures are operational and the group is ready for ongoing execution and evolution.
 
+The Organization Phase builds upon the [formation phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/formation-phase.md), transitioning from a basic framework to a fully established, formal structure with defined processes and [governance](data/concepts/governance.md) mechanisms. This phase is characterized by the implementation of the systems, procedures, and [decision-making](data/concepts/decisions.md) frameworks that were designed in the Formation phase. Getting these up and running enables the group to operate efficiently, effectively, and with the necessary [transparency](data/concepts/transparency.md) needed for the decentralized [network](data/concepts/networks.md) that it is either establishing or operating inside.
+
+The organization phase often follows a [community](data/concepts/community.md) proposal at the culmination of the Formation phase, and much of its activities will be implementing the design that was laid out in this previous phase.
+
+The Organization phase is complete when the structure outlined in the group's [group-state](docs/dao-primitives/primitives-framework/guides/design/group-state.md) documentation has been fully implemented, [roles](data/concepts/roles.md) have been filled, and the group is executing on its goals.
+
 ## Key Characteristics
 
 - **[Governance](data/concepts/governance.md) Implementation:** Detailed [decision-making](data/concepts/decisions.md) frameworks and processes that enable efficient handling of different decision types and appropriate stakeholder involvement.

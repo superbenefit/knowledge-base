@@ -12,6 +12,10 @@ publish: true
 
 Network Scale represents relationships and connections between multiple decentralized organizations and [communities](data/concepts/community.md) coordinating across [Collaboration](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md), [Coordination](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md), and [Constituency](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/constituency-scale.md) scales to achieve shared impact.
 
+Network Scale represents the highest level of group organization within the DAO [primitives](data/concepts/primitives.md) framework. It encompasses the relationships and connections between decentralized organizations, [communities](data/concepts/community.md) as well as traditional organizations, as they coordinate to achieve impact using decentralized organizing patterns.
+
+Network scale spans and leverages the three other group scales ([collaboration-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md), [coordination-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md), and [constituency-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/constituency-scale.md) scales).
+
 ## When This Scale Applies
 
 This scale is appropriate for your organization when you observe:

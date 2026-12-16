@@ -18,6 +18,8 @@ publish: true
 
 Navigate three phases to support groups in developing decentralized [governance](data/concepts/governance.md) and operational structures: assess group context, design appropriate governance systems, and implement those systems using the Primitives Framework.
 
+This guide helps facilitators navigate and use the Primitives Framework to support a group to develop a decentralized [governance](data/concepts/governance.md) and operational structure. It follows steps to assess group context, design appropriate governance and operational structures, and then implement and operationalize these systems. It serves as a roadmap to navigate through the existing framework resources, showing facilitators how to sequence and apply the tools developed here.
+
 > **Quick Navigation**: **First time facilitating?** Start with [Discovery](docs/dao-primitives/primitives-framework/guides/discovery/index.md) · **Have discovery report already?** Jump to [Design](docs/dao-primitives/primitives-framework/guides/design/index.md) · **Design approved, need to implement?** [Implementation](docs/dao-primitives/primitives-framework/guides/implementation/index.md)
 
 ---
@@ -30,7 +32,19 @@ Work through three phases in the facilitation flow:
 2. **[Design](docs/dao-primitives/primitives-framework/guides/design/index.md)** - Compose [governance](data/concepts/governance.md) and operational structure using organizational patterns. Produce a governance design proposal.
 3. **[Implement](docs/dao-primitives/primitives-framework/guides/implementation/index.md)** - Deploy the design using structured processes from implementation guides.
 
+This guide draws from the Primitives Framework and utilizes many of the documents and tools in the framework. It works through 3 basic steps in the facilitation flow: Discover, Design & Implement:
+
+1. **Discover** - Learn about the group and understand the starting context - produce a discovery report/proposal
+2. **Design** - [Governance](data/concepts/governance.md) and operational structure using organizational patterns and tools - produce a governance design/proposal
+3. **Implement** - The design using the structured processes from implementation guides
+
 > **Note**: Process complexity varies by group [scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/index.md) and [phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/index.md). A single cell requires less facilitation than a multi-stakeholder DAO network.
+
+This process will vary in its depth and rigor based on the scale and phase of the group that is being facilitated.
+
+For example, setting up a single cell within an existing operational structure could be a relatively fast process because you are dealing with a small collaboration scale team making mostly internal [decisions](data/concepts/decisions.md) about how it will structure and govern itself.
+
+At the other end of the spectrum, however, if you're dealing with a large group looking to establish a DAO, this group facilitation process will be much more involved. The larger group of stakeholders needing to be engaged across multiple different scales will be more complex and time-consuming, and the resulting [governance](data/concepts/governance.md) and operational structure will likewise be more complex.
 
 ### Key Facilitation Steps
 
