@@ -52,7 +52,7 @@ Privacy is increasingly understood as both an individual right and a collective 
 - Privacy design requires consideration of power dynamics and potential harms
 - Technical solutions must be complemented by social agreements and practices
 
-This perspective shifts privacy from a purely individual concern to an essential component of [governance](data/concepts/governance.md) and [coordination-scale](docs/dao-primitives/primitives-framework/concepts/group-scale/coordination-scale.md) in decentralized systems.
+This perspective shifts privacy from a purely individual concern to an essential component of [governance](data/concepts/governance.md) and [coordination-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md) in decentralized systems.
 
 ## Related Concepts
 

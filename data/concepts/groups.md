@@ -23,7 +23,7 @@ In decentralized systems, groups function as both autonomous units and interconn
 
 ### Groups at Different Scales
 
-The [index](docs/dao-primitives/primitives-framework/concepts/index.md) identifies three fundamental scales at which groups operate within decentralized networks, each with distinct coordination mechanisms and dynamics:
+The [concepts](docs/dao-primitives/primitives-framework/guides/concepts.md) identifies three fundamental scales at which groups operate within decentralized networks, each with distinct coordination mechanisms and dynamics:
 
 1. **Collaboration Scale**: Small teams of 3-8 people engaging in high-bandwidth, synchronous interaction to accomplish specific tasks. These intimate groups enable deep trust, rapid iteration, and contextual learning.
     
@@ -32,17 +32,17 @@ The [index](docs/dao-primitives/primitives-framework/concepts/index.md) identifi
 3. **Constituency Scale**: Large communities of hundreds to thousands of stakeholders engaging through representative mechanisms, network governance, and shared infrastructure. These groups make fundamental direction-setting decisions and steward collective resources.
     
 
-As [Building DAOs as scalable networks](../docs/dao-primitives/articles/Building DAOs as scalable networks.md) explains, effective decentralized organizations design appropriate governance and coordination mechanisms for each scale, creating harmonious systems that "leverage mechanisms that derive collective intelligence from the three different scales that a DAO network operates across."
+As [Building DAOs as scalable networks](docs/dao-primitives/articles/Building DAOs as scalable networks.md) explains, effective decentralized organizations design appropriate governance and coordination mechanisms for each scale, creating harmonious systems that "leverage mechanisms that derive collective intelligence from the three different scales that a DAO network operates across."
 
 ### Groups in the Cell Model
 
-The Cell model, described in [DAOs - From fractal primitives to network scale](../docs/dao-primitives/articles/DAOs - From fractal primitives to network scale..md), views groups as the fundamental building blocks of network organizations. Each cell represents an autonomous group that maintains its internal coherence while connecting to others through transparent agreements and shared purpose.
+The Cell model, described in [DAOs - From fractal primitives to network scale](docs/dao-primitives/articles/DAOs - From fractal primitives to network scale..md), views groups as the fundamental building blocks of network organizations. Each cell represents an autonomous group that maintains its internal coherence while connecting to others through transparent agreements and shared purpose.
 
 This model enables what the framework calls "DAOs as fractal networks of connected cells" where small autonomous teams self-organize around opportunities while remaining aligned with network-wide direction. The relationship between cells is neither hierarchical nor completely independent, but rather based on mutual agreements that establish how groups will coordinate while preserving their autonomy.
 
 ### Groups in Developmental Phases
 
-Groups evolve through distinct developmental phases as they mature, each characterized by different priorities, activities, and coordination mechanisms. The [DAO Primitives framework](../docs/dao-primitives/primitives-framework/index.md) identifies four key phases:
+Groups evolve through distinct developmental phases as they mature, each characterized by different priorities, activities, and coordination mechanisms. The [DAO Primitives framework](docs/dao-primitives/primitives-framework/index.md) identifies four key phases:
 
 1. **Conversation Phase**: Exploratory dialogue focused on building relationships, establishing shared context, and identifying potential areas for collaboration.
     
