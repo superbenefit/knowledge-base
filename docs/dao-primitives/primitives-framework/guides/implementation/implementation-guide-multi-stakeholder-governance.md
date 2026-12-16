@@ -21,6 +21,8 @@ Design and implement [network-scale](docs/dao-primitives/primitives-framework/gu
 
 Use the [DAO Primitives framework](docs/dao-primitives/primitives-framework/guides/concepts.md) to compose governance from fundamental building blocks ([primitives](data/concepts/primitives.md)), creating customized structures for partnerships spanning Web3 and traditional organizations.
 
+This approach is built around experiments that SuperBenefit has done in creating multi-stakeholder partnerships between web3 and non-web3 organizations to experiment on new governance structures and approaches.
+
 ### Related Implementation Guides
 
 Multi-Stakeholder Governance works as part of an interlocking three-layer system, creating partnerships across organizational boundaries:
