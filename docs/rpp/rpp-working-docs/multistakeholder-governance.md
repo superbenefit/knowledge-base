@@ -10,7 +10,7 @@ publish: false
 type: pattern
 ---
 
-Multi-stakeholder [governance](data/concepts/governance.md) enables purpose-aligned networks of stakeholders to [coordinate](docs/dao-primitives/primitives-framework/concepts/group-scale/coordination-scale.md) around [shared resources](data/concepts/resources.md) and [objectives](data/concepts/goals.md) using decentralized infrastructure and open protocols.
+Multi-stakeholder [governance](data/concepts/governance.md) enables purpose-aligned networks of stakeholders to [coordinate](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md) around [shared resources](data/concepts/resources.md) and [objectives](data/concepts/goals.md) using decentralized infrastructure and open protocols.
 
 related to:
 - [Community Governance](docs/rpp/rpp-working-docs/community-governance.md)

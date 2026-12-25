@@ -17,7 +17,7 @@ Digital rights extend established principles of human rights and civil liberties
 
 In Web3 and [decentralized](data/concepts/decentralization.md) contexts, digital rights take on particular significance because these systems are explicitly designed as alternatives to centralized platforms that have historically concentrated control over user data, identity, and economic activity. By building rights-respecting properties into protocol-level infrastructure rather than relying on platform policies, decentralized systems aim to make digital rights structurally guaranteed rather than conditionally granted.
 
----
+![Embedding digital rights into our digital systems](https://youtu.be/MnhHzOwRLoo?si=I-S7HL3Sh9CJfhUm)
 
 ## Uses of "Digital Rights"
 

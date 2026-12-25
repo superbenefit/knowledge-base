@@ -1,6 +1,6 @@
 ---
 group: dao-primitives
-title: Primitives Framework
+title: DAO Primitives Framework
 description: A systematic approach to designing decentralized organizations as purpose-aligned networks of small autonomous teams
 publish: true
 type: guide
@@ -11,160 +11,72 @@ tags:
   - coordination
 ---
 
-A systematic approach to designing decentralized organizations as purpose-aligned networks of small autonomous teams.
+A framework for building decentralized organizations as purpose-aligned networks of small autonomous teams.
 
 ## What Is This Framework?
 
-The Primitives Framework helps organizations design coordination systems that balance efficiency with innovation, autonomy with alignment, and flexibility with coherence. It provides **organizational patterns** (structural building blocks) and **dimensional lenses** (assessment tools) that can be combined to create governance and operational systems tailored to specific contexts.
+The Primitives Framework is a collection of articles, guides and reference materials to help you effectively adopt decentralized coordination tooling in your team, organization or network:
 
-The framework addresses a crucial challenge: how can decentralized networks scale while maintaining the responsiveness and adaptability needed for complex, evolving environments?
+- [Published Articles](docs/dao-primitives/articles/index.md) to help you understand our organizing philosophy, how we work at SuperBenefit, and our approach to designing this framework
+- [Informative Guides](docs/dao-primitives/primitives-framework/guides/index.md) to help you identify your social groupings, design trust zones and organizational structure, then implement the tools, rules and practices you need to fulfill your purpose.
+- [Case Studies](docs/dao-primitives/primitives-framework/studies/index.md) and reference material to help you understand how this framework can be used in practice, and evaluate the outcomes produced by others who've used it before.
 
-## Who Is This For?
 
-**Organization Designers** working on DAO governance and decentralized coordination structures
 
-**Facilitators** helping groups establish or evolve their governance and operational systems
+### Who Is This Framework For?
 
-**Communities** transitioning from informal coordination to formal organizational structures
+This framework is designed for organizations at the intersection of social impact and decentralized technology; groups looking to adopt Web3 coordination tools, networks and funders experimenting with decentralized approaches to systems change, and capacity builders supporting communities through governance transitions. It's most valuable for teams navigating the "how" of practical implementation: you understand why decentralization matters, but need systematic guidance for translating purpose into practice.
 
-**Developers** implementing governance systems and coordination infrastructure
+If your organization already has a strong grasp of its group state and established practices for self-organizing onchain, you may find individual framework components useful as reference material, though the full discovery-through-implementation process may be more structured than you need.
 
-## Start Here
+### Why Did We Make This Framework?
 
-Choose your path based on where you are:
+The Primitives Framework emerged from SuperBenefit's practical work organizing ourselves and helping organizations navigate the transition to decentralized coordination. Our goal at SuperBenefit is to research and advocate for the effective adoption of emerging, decentralized technologies in pursuit of pro-social systems transformation. Following our commitment to "bridging old into better", we recognize that most people and organizations who share our commitment to social impact are *offchain*, and require practical, high-level guidance for adopting decentralized coordination tools.
 
-### Learning the Framework
-
-**New to these concepts?** Start with [Framework Concepts](docs/dao-primitives/primitives-framework/concepts/index.md) to understand the core ideas, dimensional lenses, and organizational patterns.
-
-**Want the complete picture?** Read through the conceptual foundations, then explore the dimensional lenses (Phase, Scale, State) and organizational patterns (DAOs, Cells, Roles, Tasks).
-
-### Designing an Organization
-
-**Ready to design governance?** Follow the [Group Facilitation Guide](docs/dao-primitives/primitives-framework/implementation/group-facilitation.md) through Discovery → Design → Implementation.
-
-**Need specific patterns?** Browse the [tags directory](tags/) for organizational patterns and concepts.
-
-**Looking for examples?** See the [RPP Governance Case Study](docs/dao-primitives/primitives-framework/studies/rpp-governance-case-study.md) for a real-world implementation.
-
-### Implementing Systems
-
-**Choosing governance approach?** Review the [implementation guides](implementation/) for operational, community, and multi-stakeholder governance.
-
-**Need technical tools?** Implementation guides cover selecting and deploying governance protocols, smart contracts, and coordination infrastructure.
+We created this framework to help SuperBenefit contributors, its partners and collaborators, and the general public to approach decentralized tech adoption. We hope to provide both a practical framework for tool selection and adoption, and a jumping-off point to explore other the frameworks, tools, practices and organizing patterns which you'll find in the knowledge commons.
 
 ---
 
-## Framework Structure
+## How to Use This Framework
 
-### Core Concepts
+==Three phases mirror how decentralized organizations naturally evolve—from understanding your current reality, to designing your coordination systems, to implementing the tools that support your work.==
 
-The framework is built on two complementary elements:
+==This systematic approach addresses a crucial challenge: how can decentralized networks scale while maintaining the responsiveness and adaptability needed for complex, evolving environments? Contextual lenses help you understand your organizational reality, while practical patterns enable you to build coordination systems that balance efficiency with innovation, autonomy with alignment, and flexibility with coherence.==
 
-**[Dimensional Lenses](docs/dao-primitives/primitives-framework/concepts/index.md#dimensional-lense)** - Three perspectives for assessing organizational context:
-- **Phase:** Developmental stage (Conversation → Formation → Organization → Iteration → Completion)
-- **Scale:** Size and complexity (Collaboration < 10 → Coordination 10-150 → Constituency 100s+ → Network)
-- **State:** Documentation of Purpose, Practice, and Progress
+The Primitives Framework is just one of many approaches to adopting decentralized technology. We hope that you'll explore other approaches as well, and have deliberately structured this framework with clear parallels to other common decentralized governance frameworks so that you can deviate or dive deeper at any step along the way. 
 
-**[Organizational Patterns](docs/dao-primitives/primitives-framework/concepts/index.md#organizational-patterns)** - Four fundamental building blocks:
-- **DAOs:** Purpose-aligned networks of small autonomous teams
-- **Cells:** Small autonomous teams (< 10 people) with networked autonomy
-- **Roles:** Sets of responsibilities, permissions, and accountabilities
-- **Tasks:** Defined work with clear deliverables
+**Want to dive deeper into our organizing philosophy?** Explore our [article collection](docs/dao-primitives/articles/index.md) examining DAOs as networked systems, scaling dynamics, and governance approaches.
 
-> **Understanding "Primitives"**: The framework uses "patterns" to describe organizational structures (DAOs, Cells, Roles, Tasks) and reserves "primitives" for technical implementation tools (smart contracts, tokens, governance protocols). The framework helps you understand your organizational structure before selecting technical primitives to implement it.
+## Guides
 
-### Discovery → Design → Implementation
+==Access framework resources organized by three lifecycle stages for building decentralized coordination systems:==
 
-The framework guides you through a three-phase process:
+1. **Discovery** — Identify social groups where collaboration naturally occurs, and discover their current organizational context.
+2. **Design** — Define trust zones that social groups occupy via delegation, network those trust zones together into an organizational graph, select organizational patterns, and compose governance and operational structures
+3. **Implementation** — Deploy patterns and primitives for your specific context
 
-**1. Discovery Phase**
-- Assess your group's current phase and scale
-- Map stakeholder landscape and organizational context
-- Document shared understanding and divergent perspectives
-- Produce discovery report with insights and direction
+**New to the framework?** Start with the [Conceptual Framework](docs/dao-primitives/primitives-framework/guides/concepts.md) to understand core ideas, contextual lenses (phase, scale, values), and organizational patterns.
 
-**2. Design Phase**
-- Select appropriate organizational patterns based on discovery insights
-- Choose governance approach aligned with group values and needs
-- Compose patterns into functional governance and operational structures
-- Get stakeholder feedback and approval on design
+#### Discovery
 
-**3. Implementation Phase**
-- Deploy technical infrastructure (governance protocols, coordination tools)
-- Establish operational systems and information flows
-- Launch with appropriate formality for current phase
-- Iterate and evolve based on feedback and changing context
+Begin by mapping your organizational context. Identify distinct social groups where collaboration naturally occurs. Assess each group's current [phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/index.md), [scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/index.md), and [values](docs/dao-primitives/primitives-framework/guides/discovery/group-values.md). Document both shared purpose and divergent perspectives. Produce a discovery report that captures stakeholder insights and, optionally, validated [group state](docs/dao-primitives/primitives-framework/guides/design/group-state.md) documentation.
 
----
+This work is especially valuable for polycentric governance systems and complex multi-stakeholder environments, where surfacing diverse perspectives early prevents misalignment later. See the [Discovery Guide](docs/dao-primitives/primitives-framework/guides/discovery/index.md) for detailed facilitation approaches, or use tools like [Gardnr's Trust Zone Builder](https://gardnr.hatsprotocol.xyz/thread/9e147f02-8826-482e-bb5c-5aabbaa5d435) to structure your discovery process.
 
-## Directory Guide
+#### Design
 
-### Getting Started
+Define [trust zones](https://blog.hatsprotocol.xyz/making-daos-work) that your discovered social groups occupy within the organization. Recognize that social groups and trust zones aren't one-to-one—groups may occupy multiple trust zones, and trust zones may include non-group agents. Evaluate and select [organizational patterns](data/concepts/primitives.md) based on your contextual lenses (phase, scale, values), then compose them into governance and operational structures tailored to your needs.
 
-- **[Framework Concepts](docs/dao-primitives/primitives-framework/concepts/index.md)** - Core ideas, dimensional lenses, organizational patterns
-- **[Group Facilitation Guide](docs/dao-primitives/primitives-framework/implementation/group-facilitation.md)** - Complete guide through Discovery → Design → Implementation
-- **[README](readme.md)** - Technical navigation and directory structure
+==Create your organizational graph by networking trust zones together with their organizational structure and occupying agents. This graph makes explicit which entities exist in your network, how authority flows between them, and what agreements govern their relationships.==
 
-### Dimensional Lenses
+See the [Design Guide](docs/dao-primitives/primitives-framework/guides/design/index.md) for pattern selection frameworks and trust zone definition approaches, or explore the [Blockchain Governance Toolkit](data/links/The%20Blockchain%20Governance%20Toolkit.md) for values-based governance design.
 
-- **[Group Phase](group-phase/)** - Five developmental stages and their characteristics
-  - Conversation, Formation, Organization, Iteration, Completion
-- **[Group Scale](group-scale/)** - Four scales and appropriate coordination mechanisms
-  - Collaboration (< 10), Coordination (10-150), Constituency (100s+), Network
+#### Implementation
 
-### Organizational Patterns
+Deploy specific patterns and [primitives](data/concepts/primitives.md)—the technical tools, protocols, and practices—for each trust zone.
 
-All patterns are documented in the [tags directory](tags/):
-- **Organizational patterns**: [DAOs](data/concepts/daos.md), [Cells](data/resources/patterns/cells.md), [Roles](data/concepts/roles.md), [Tasks](data/concepts/tasks.md)
-- **Coordination patterns**: [Group State](docs/dao-primitives/primitives-framework/concepts/group-state.md), [Community Governance](data/resources/patterns/community-governance.md), [Operational Governance](data/resources/patterns/operational-governance.md)
-- **Cell patterns**: [Cell State](data/resources/patterns/cell-state.md), [Decider Protocol](data/resources/patterns/decider.md)
+Select governance protocols (voting systems, treasury management), coordination tools (communication platforms, project management), and operational practices (decision-making processes, resource allocation mechanisms) appropriate for your phase and scale. Common governance patterns include [operational governance](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-operational-governance.md) (day-to-day execution), [community governance](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-community-governance.md) (constituency-scale decision-making), and [multi-stakeholder governance](docs/dao-primitives/primitives-framework/guides/implementation/implementation-guide-multi-stakeholder-governance.md) (balancing diverse interests). Launch with appropriate formality for your current phase, then iterate based on feedback and evolving context. See the [implementation guides](docs/dao-primitives/primitives-framework/guides/implementation/index.md) and [case studies](docs/dao-primitives/primitives-framework/studies/index.md) for specific examples.
 
-### Implementation Resources
+### Case Studies & Further Reading
 
-- **[Implementation Guides](implementation/)** - Detailed guides for specific governance approaches
-  - Operational Governance - internal execution and operations
-  - Community Governance - broad stakeholder participation
-  - Multi-Stakeholder Governance - diverse constituency coordination
-- **[Articles](articles/)** - Articles on scaling, network dynamics, and permissionless-ness
-- **[Case Studies](docs/dao-primitives/primitives-framework/studies/rpp-governance-case-study.md)** - Real-world implementation examples
-
----
-
-## Key Principles
-
-**Flexible yet Coherent**: Patterns can be combined in various ways while maintaining interoperability and coherent structures.
-
-**Context-Appropriate**: Different phases and scales require different tools, practices, and governance mechanisms.
-
-**Transparent Coordination**: Clear documentation of group state (Purpose, Practice, Progress) enables decentralized coordination without hierarchical oversight.
-
-**Permissionless Innovation**: Design for the freedom to work autonomously, attract collaborators, and propose to the broader network.
-
-**Multi-Scale Governance**: Organizations operate at multiple scales simultaneously - design coordination mechanisms appropriate to each scale.
-
----
-
-## Framework Applications
-
-**New Organization Design** - Start from scratch with appropriate patterns for your phase and scale
-
-**Existing Organization Evolution** - Incrementally transition toward more decentralized models
-
-**Inter-Organizational Coordination** - Design collaborative structures between multiple organizations or DAOs
-
-**Network Governance** - Establish coordination systems for purpose-aligned networks
-
----
-
-## Related Resources
-
-**Notes Directory** - `notes/dao-primitives/` contains working documentation, additional patterns, and extended guides
-
-**Templates** - `notes/dao-primitives/resources/templates/` for group state and other documentation
-
-**Pattern Library** - `notes/dao-primitives/implementation/patterns/` for additional coordination patterns
-
----
-
-*The Primitives Framework is developed and maintained by SuperBenefit as part of the DAO Primitives Project.*
+- [Reimagining Power Governance Case Study](docs/dao-primitives/primitives-framework/studies/rpp-governance-case-study.md) - A multi-stakeholder network supporting experiments in decentralized governance adoption for the social impact sector.

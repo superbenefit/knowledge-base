@@ -17,7 +17,7 @@ related to:
 - Multi-Stakeholder Governance
 - [Operational Governance](docs/rpp/rpp-working-docs/operational-governance.md)
 
-This pattern provides a [framework](data/concepts/frameworks.md) for implementing efficient, transparent, and adaptable operational systems that maintain [autonomy](data/concepts/autonomy.md) while ensuring [coordination-scale](docs/dao-primitives/primitives-framework/concepts/group-scale/coordination-scale.md).
+This pattern provides a [framework](data/concepts/frameworks.md) for implementing efficient, transparent, and adaptable operational systems that maintain [autonomy](data/concepts/autonomy.md) while ensuring [coordination-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/coordination-scale.md).
 
 ---
 

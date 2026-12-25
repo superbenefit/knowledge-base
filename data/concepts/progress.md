@@ -27,9 +27,9 @@ In traditional organizational structures, progress typically refers to advanceme
 
 In agile methodologies and responsive systems, progress is tracked through more dynamic and visible systems like kanban boards, burndown charts, and regular stand-up meetings. These approaches emphasize real-time visibility of work in process, blockers, and completed items, allowing for rapid adaptation and continuous improvement.
 
-### Progress in [DAO Primitives framework](../docs/dao-primitives/primitives-framework/index.md)
+### Progress in [DAO Primitives framework](docs/dao-primitives/primitives-framework/index.md)
 
-In the [DAO Primitives Framework](data/concepts/primitives.md), "Progress" is one of three core dimensions of [Group State](docs/dao-primitives/primitives-framework/concepts/group-state.md) (alongside [Purpose](data/concepts/purpose.md) and [Practice](data/concepts/practices.md)). It represents the tools and practices by which a team achieves and demonstrates its activities and outcomes, serving both internal and external coordination needs.
+In the [DAO Primitives Framework](data/concepts/primitives.md), "Progress" is one of three core dimensions of [Group State](docs/dao-primitives/primitives-framework/guides/design/group-state.md) (alongside [Purpose](data/concepts/purpose.md) and [Practice](data/concepts/practices.md)). It represents the tools and practices by which a team achieves and demonstrates its activities and outcomes, serving both internal and external coordination needs.
 
 As a component of Group State, Progress includes:
 
