@@ -1,5 +1,8 @@
 ---
 group: aifs
+date: 2025-03-26
+publish: false
+---
 
 # Meeting Agenda
 
@@ -12,10 +15,6 @@ group: aifs
 - One pager to Doug & Jumpstart
 
 - Chiliz opportunity
-
-date: 2025-03-26
-publish: false
----
 
 # Action Items
 

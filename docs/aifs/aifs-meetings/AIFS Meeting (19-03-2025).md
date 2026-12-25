@@ -1,5 +1,8 @@
 ---
 group: aifs
+date: 2025-03-19
+publish: false
+---
 
 # Meeting Agenda
 
@@ -16,10 +19,6 @@ Weekly meeting agenda & notes for the WREEP web3 core team.
 - **_Longer Items:_**
 
   -  
-
-date: 2025-03-19
-publish: false
----
 
 # Decision Log
 

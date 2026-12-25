@@ -1,5 +1,8 @@
 ---
 group: aifs
+date: 2025-05-30
+publish: false
+---
 
 # Action Items
 
@@ -8,10 +11,6 @@ group: aifs
 - Shannon to drop new title options and images in Discord for review and approval
 
 - AIFS to submit proposal to Chiliz
-
-date: 2025-05-30
-publish: false
----
 
 # Outline
 

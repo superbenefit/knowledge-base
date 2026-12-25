@@ -1,7 +1,7 @@
 ---
 group: rpp
 type: note
-title: Implementation Path: Adaptive Evolution
+title: "Implementation Path: Adaptive Evolution"
 publish: false
 ---
 

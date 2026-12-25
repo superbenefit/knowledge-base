@@ -1,7 +1,7 @@
 ---
 group: rpp
 type: note
-title: Implementation Paths: Deep Context for Playbook Development
+title: "Implementation Paths: Deep Context for Playbook Development"
 publish: false
 ---
 

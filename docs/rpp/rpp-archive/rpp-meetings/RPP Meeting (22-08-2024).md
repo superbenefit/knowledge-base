@@ -1,5 +1,8 @@
 ---
 group: rpp
+tags: meetings
+date: 2024-02-28
+---
 
 # Meeting Agenda
 
@@ -75,10 +78,6 @@ We are trying to get to better outcomes, better decisions that produce positive 
 Our thesis is that if we reimagine power in this context we can produce more intelligent systems that are capable of making better decisions for the complex environments that we are existing in. 
 
 If this is the case then we are looking for the specific systems of power that are structured into the capital -> recipient flow that can be reimagined to produce a more intelligent system capable of producing better outcomes.
-
-tags: meetings
-date: 2024-02-28
----
 
 Meeting notes - 27/8/24
 
