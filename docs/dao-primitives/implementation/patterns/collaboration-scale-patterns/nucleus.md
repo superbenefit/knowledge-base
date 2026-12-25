@@ -108,7 +108,7 @@ The nucleus primitive is implemented in several patterns:
 - [Coordination](data/concepts/coordination.md) - Nucleus enables coordination by providing transparent group state
 - [Governance](data/concepts/governance.md) - State documentation supports governance practices
 - [Cell State](data/resources/patterns/cell-state.md) - The pattern that implements nucleus for cells
-- [Group State](docs/dao-primitives/primitives-framework/concepts/group-state.md) - Framework concept that nucleus embodies
+- [Group State](docs/dao-primitives/primitives-framework/guides/design/group-state.md) - Framework concept that nucleus embodies
 
 ---
 

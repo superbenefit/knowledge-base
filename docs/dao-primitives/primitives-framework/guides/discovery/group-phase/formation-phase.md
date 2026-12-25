@@ -44,6 +44,12 @@ The Formation Phase marks the transition from exploration to structured commitme
 
 Move to [Organization Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/organization-phase.md) when the proposal is approved and the group is ready to implement formal structure.
 
+The Formation Phase represents the critical transition from open exploration to structured commitment within decentralized networks. Following the ideation and relationship-building of the [Conversation Phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/conversation-phase.md), groups in Formation begin establishing clear boundaries, formalizing [agreements](data/concepts/agreements.md), and designing the structure needed for coordinated action. This phase transforms emerging potential into concrete design, creating the foundation for functional structure to be implemented.
+
+The formation phase usually culminates in a proposal or some other ask from the community or governance structure that the group is forming within. This is in order to gain funding/[resources](data/concepts/resources.md), partnerships, legitimacy, etc. to allow for the formal implementation of the group's structure in the Organization phase.
+
+When the formation phase is complete, a group is ready to move on to the [organization phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/organization-phase.md).
+
 ## Key Characteristics
 
 - **Purpose Definition:** The group works from the clear, specific purpose statement that emerged in the [conversation-phase](docs/dao-primitives/primitives-framework/guides/discovery/group-phase/conversation-phase.md) phase. This defines its reason for existence and intended contribution to the broader network.

@@ -12,6 +12,14 @@ publish: true
 
 Coordination Scale represents 10-150 individuals or multiple teams working together toward shared goals, requiring more sophisticated [coordination](data/concepts/coordination.md) mechanisms and communication strategies than [Collaboration Scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md).
 
+Coordination Scale represents a larger level of group organization than [collaboration scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md). It involves larger [groups](data/concepts/groups.md) or multiple groups working together towards a shared goal, requiring more sophisticated [coordination](data/concepts/coordination.md) mechanisms and communication strategies.
+
+While the exact upper limit of group size is flexible, Coordination Scale groups typically range from 10 to 150 individuals.
+
+Coordination scale is too large to afford the nuanced sense-making, creativity, and conflict management that [Collaboration Scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md) groups are capable of, but are still small enough to be effective at delivering well-scoped and planned activities. Beyond its limits (roughly 150 members - see [Dunbar's number](https://en.wikipedia.org/wiki/Dunbar%27s_number)), [coordination](data/concepts/coordination.md) becomes too costly and difficult and should be either broken into smaller coordination efforts or transitioned to a [Constituency Scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/constituency-scale.md) approach.
+
+While [collaboration-scale](docs/dao-primitives/primitives-framework/guides/discovery/group-scale/collaboration-scale.md) scale outlines small, high-context, high-trust group formation, coordination scale can leverage groups of a similar size as part of its operational structure. The difference here is that these groups will be more purely functional, efficiently delivering on known processes to achieve predictable results. Whereas a collaboration scale group will exhibit properties like autonomy, sense-making, creativity, and adaptability as a result of its less constrained design.
+
 ## When This Scale Applies
 
 This scale is appropriate for your organization when you observe:
