@@ -39,11 +39,11 @@ Focuses on aligning key stakeholder interests and managing relationships between
 
 ### DAO Primitives Articles
 
-- [DAOs aren't things... they are flows](../docs/dao-primitives/articles/DAOs aren't things... they are flows..md)
-- [Scale and the levers that provide DAOs their power](../docs/dao-primitives/articles/Scale and the levers that provide DAOs their power.md)
-- [DAOs - From fractal primitives to network scale](../docs/dao-primitives/articles/DAOs - From fractal primitives to network scale..md)
-- [Minimum Viable Permissionless-ness](../docs/dao-primitives/articles/Minimum Viable Permissionless-ness.md)
-- [Building DAOs as scalable networks](../docs/dao-primitives/articles/Building DAOs as scalable networks.md)
+- [DAOs aren't things... they are flows](docs/dao-primitives/articles/daos-arent-things-they-are-flows.md)
+- [Scale and the levers that provide DAOs their power](docs/dao-primitives/articles/scale-and-the-levers-that-provide-daos-their-power.md)
+- [DAOs - From fractal primitives to network scale](docs/dao-primitives/articles/daos-from-fractal-primitives-to-network-scale.md)
+- [Minimum Viable Permissionless-ness](docs/dao-primitives/articles/minimum-viable-permissionless-ness.md)
+- [Building DAOs as scalable networks](docs/dao-primitives/articles/building-daos-as-scalable-networks.md)
 
 
 ## Governance Frameworks
