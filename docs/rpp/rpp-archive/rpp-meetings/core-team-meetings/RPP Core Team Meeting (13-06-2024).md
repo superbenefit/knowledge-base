@@ -1,5 +1,8 @@
 ---
 group: rpp
+tags: meetings
+date: 2024-06-13
+---
 
 # Check-In
 
@@ -42,10 +45,6 @@ group: rpp
 
  
  
-
-tags: meetings
-date: 2024-06-13
----
 
 ## Progress Review
 

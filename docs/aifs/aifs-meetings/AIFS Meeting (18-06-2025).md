@@ -1,5 +1,8 @@
 ---
 group: aifs
+date: 2025-06-18
+publish: false
+---
 
 # Meeting Agenda
 
@@ -22,10 +25,6 @@ _Weekly meeting agenda & notes for the AIFS community._
 -  Tech365 Grant
 
 - 
-
-date: 2025-06-18
-publish: false
----
 
 # Decision Log
 

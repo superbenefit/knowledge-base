@@ -1,5 +1,8 @@
 ---
 group: aifs
+date: 2025-03-31
+publish: false
+---
 
 ## Attendees
 
@@ -28,10 +31,6 @@ group: aifs
   - playbooks
 
   - ethereum localism
-
-date: 2025-03-31
-publish: false
----
 
 ## Questions to Consider
 

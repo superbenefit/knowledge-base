@@ -1,7 +1,7 @@
 ---
 group: rpp
 type: note
-title: Implementation Path: Experimentation
+title: "Implementation Path: Experimentation"
 publish: false
 ---
 

@@ -1,13 +1,12 @@
 ---
 group: aifs
+date: 2025-06-11
+publish: false
+---
 
 # Meeting Agenda
 
 Weekly meeting for the AIFS team.
-
-date: 2025-06-11
-publish: false
----
 
 # Action Items
 
