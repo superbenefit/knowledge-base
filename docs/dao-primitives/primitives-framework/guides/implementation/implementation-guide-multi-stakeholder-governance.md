@@ -557,6 +557,15 @@ The separation between stakeholder guidance and operational execution is central
 
 ## Related Concepts
 
+- [Multi-Stakeholder Governance](data/resources/patterns/community-governance.md) - Pattern for community-level governance
+- [Operational Governance](data/resources/patterns/operational-governance.md) - Day-to-day execution within stakeholder-set boundaries
+- [Cell](data/resources/patterns/cells.md) - Small autonomous teams that form operational structure
+- [Governance](data/concepts/governance.md) - Decision-making frameworks and processes
+- [Coordination](data/concepts/coordination.md) - Mechanisms for aligning stakeholder and operational activities
+- [DAOs](data/concepts/daos.md) - Organizations using multi-stakeholder governance
+- [Primitives](data/concepts/primitives.md) - Building blocks for governance systems
+- [Teams](data/concepts/teams.md) - Stakeholder groups and operational cells
+
 - [Governance](data/concepts/governance.md) - Decision-making systems being implemented
 - [DAOs](data/concepts/daos.md) - Organizations implementing these patterns
 - [Coordination](data/concepts/coordination.md) - Mechanisms for implementing governance
