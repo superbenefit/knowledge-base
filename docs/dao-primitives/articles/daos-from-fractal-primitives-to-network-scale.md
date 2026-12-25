@@ -158,8 +158,8 @@ The limited liability company primitive was able to produce the vastly complex g
 
 ### Article Series
 
-- Previous: [Scale and the levers that provide DAOs their power](docs/dao-primitives/articles/Scale and the levers that provide DAOs their power.md)
-- Next: [Minimum Viable Permissionless-ness](docs/dao-primitives/articles/Minimum Viable Permissionless-ness.md)
+- Previous: [Scale and the levers that provide DAOs their power](docs/dao-primitives/articles/scale-and-the-levers-that-provide-daos-their-power.md)
+- Next: [Minimum Viable Permissionless-ness](docs/dao-primitives/articles/minimum-viable-permissionless-ness.md)
 
 ---
 

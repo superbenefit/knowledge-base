@@ -38,7 +38,7 @@ Many [blockchain](data/concepts/blockchain.md) [protocols](data/concepts/protoco
 
 As described in the [Primitives Framework](docs/dao-primitives/primitives-framework/index.md), DAOs can be understood as "purpose-aligned networks of small autonomous teams" that coordinate through transparent agreements, rather than hierarchical management structures. This perspective views DAOs as fluid coordination systems where smaller groups (Cells) self-organize around a shared purpose while maintaining their autonomy. The network provides infrastructure for these groups to discover each other, share resources, and align activities toward common goals without requiring centralized direction.
 
-As noted in [DAOs aren't things... they are flows](../docs/dao-primitives/articles/DAOs aren't things... they are flows..md):
+As noted in [DAOs aren't things... they are flows](docs/dao-primitives/articles/daos-arent-things-they-are-flows.md):
 
 > "If we can shed this 'company as centralising entity' paradigm and instead see DAOs not as entities but as centerless networks with coordinated flows of resources, then a whole new way of looking at business and economics becomes possible."
 
@@ -55,7 +55,7 @@ DAOs also represent laboratories for social, economic, and governance experiment
 
 ### DAOs as Network Economies
 
-Unlike companies that operate business models, DAOs can function as network economies that harness both scaling infrastructure and creative networks. As described in [Scale and the levers that provide DAOs their power](../docs/dao-primitives/articles/Scale and the levers that provide DAOs their power.md), this enables DAOs to achieve efficiencies similar to traditional organizations while maintaining the innovation capacity typically lost in rigid hierarchies.
+Unlike companies that operate business models, DAOs can function as network economies that harness both scaling infrastructure and creative networks. As described in [Scale and the levers that provide DAOs their power](docs/dao-primitives/articles/scale-and-the-levers-that-provide-daos-their-power.md), this enables DAOs to achieve efficiencies similar to traditional organizations while maintaining the innovation capacity typically lost in rigid hierarchies.
 
 > "DAOs are network economies, not business models. And as network economies they can be more like cities and can escape the rigid and finite fate of companies."
 
